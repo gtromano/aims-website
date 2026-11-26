@@ -32,6 +32,8 @@ There is also a [one-slide summary (PDF)](files/AI-access-for-researchers.pdf) w
 [Programme page →](https://openai.com/index/chatgpt-for-academic-researchers/)
 :::
 
+**Also worth a look:** [Open Math OS](https://www.openmathmodel.org/), a free research workspace from the Open Math Model initiative. It is built on open-weight models and comes with Lean, SageMath and other mathematical tools preinstalled.
+
 *Summarised from the programme pages on 26 November 2026. Terms may change, so check each page before applying.*
 
 ## Tools mentioned in sessions
