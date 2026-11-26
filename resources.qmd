@@ -5,36 +5,44 @@ description: "Opportunities, tools and links collected through AIMS sessions."
 
 ## Free AI access for researchers
 
-Two programmes currently give academic researchers free access to frontier AI tools.
-There is also a [one-slide summary (PDF)](files/AI-access-for-researchers.pdf) with QR codes, for sharing.
+These currently give academic researchers free access to AI tools.
+There is also a [one-slide summary (PDF)](files/AI-access-for-researchers.pdf) of the first two, with QR codes, for sharing.
 
-::: {.pixel-box}
-### Claude Team plan for scientists (Anthropic)
+:::: {.resource-cards .column-body-outset}
 
-- Standard seats are free for 12 months (normally \$20/month). Premium seats are \$15/month (normally \$100).
-- A PI signs up and adds their group, with 1 to 25 seats.
-- Includes Claude, Claude Code and Cowork, plus scientific database connectors.
-- **Who:** PIs (or equivalent) at universities and non-profit research institutes in the sciences, mathematics, computer science and engineering.
-- **How:** verify as a PI on the programme page. Review takes 5–7 working days, and availability is limited.
+::: {.pixel-box .resource-card}
+[Anthropic]{.card-source}
+
+[Claude Team plan for scientists]{.card-title}
+
+Free Standard seats for 12 months for PIs and their research groups.
 
 [Programme page →](https://claude.com/programs/team-plan-for-scientists)
 :::
 
-::: {.pixel-box}
-### ChatGPT for Academic Researchers (OpenAI)
+::: {.pixel-box .resource-card}
+[OpenAI]{.card-source}
 
-- Free access to frontier models across ChatGPT, ChatGPT Work and Codex.
-- Higher usage limits, expanded deep research and larger context windows.
-- Approved researchers can invite up to 4 collaborators from their institution.
-- **Who:** researchers in the sciences, mathematics and engineering at selected research-intensive universities.
-- **How:** verify your affiliation and describe your research. New applications opened on 23 November 2026.
+[ChatGPT for Academic Researchers]{.card-title}
+
+Free access to frontier models for researchers at selected universities.
 
 [Programme page →](https://openai.com/index/chatgpt-for-academic-researchers/)
 :::
 
-**Also worth a look:** [Open Math OS](https://www.openmathmodel.org/), a free research workspace from the Open Math Model initiative. It is built on open-weight models and comes with Lean, SageMath and other mathematical tools preinstalled.
+::: {.pixel-box .resource-card}
+[Open Math Model]{.card-source}
 
-*Summarised from the programme pages on 26 November 2026. Terms may change, so check each page before applying.*
+[Open Math OS]{.card-title}
+
+Free research workspace on open-weight models, with Lean and SageMath built in.
+
+[Programme page →](https://www.openmathmodel.org/)
+:::
+
+::::
+
+*Summarised on 26 November 2026. Terms may change, so check each page before applying.*
 
 ## Tools mentioned in sessions
 

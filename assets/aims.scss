@@ -196,3 +196,34 @@ $footer-fg: #e9dcf5;
   > :last-child { margin-bottom: 0; }
   h2:first-child, h3:first-child { margin-top: 0; }
 }
+
+// compact programme cards on the resources page, side by side
+.resource-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0;
+}
+
+.resource-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  p { margin-bottom: 0.5rem; }
+  > p:last-child { margin: auto 0 0; padding-top: 0.25rem; font-weight: 600; }
+}
+
+.card-source {
+  font-family: "Silkscreen", monospace;
+  font-size: 0.8rem;
+  color: $aims-purple;
+  letter-spacing: 0.03em;
+}
+
+.card-title {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 750;
+  line-height: 1.25;
+  color: $aims-plum;
+}
