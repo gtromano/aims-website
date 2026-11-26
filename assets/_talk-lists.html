@@ -1,0 +1,23 @@
+<script>
+// Re-split session lists using the visitor's own date, so a session moves
+// from "Schedule" to "Past sessions" the day after it happens, even if the
+// site has not been rebuilt since. Mirrors the logic in assets/talks.ejs.
+(function () {
+  const pad = (n) => String(n).padStart(2, "0");
+  const now = new Date();
+  const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  document.querySelectorAll(".talk-list").forEach((list) => {
+    const mode = list.dataset.mode;
+    let shown = 0;
+    list.querySelectorAll(".talk-card").forEach((card) => {
+      const isPast = card.dataset.date < today;
+      let show = mode === "past" ? isPast : !isPast;
+      if (mode === "next" && show) show = shown === 0;
+      card.hidden = !show;
+      if (show) shown++;
+    });
+    const empty = list.querySelector(".talk-empty");
+    if (empty) empty.hidden = shown > 0;
+  });
+})();
+</script>

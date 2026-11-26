@@ -1,0 +1,5 @@
+/.quarto/
+/_site/
+/.claude/
+.Rproj.user/
+.DS_Store

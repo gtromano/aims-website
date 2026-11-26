@@ -1,0 +1,17 @@
+---
+title: "Past sessions"
+description: "Every AIMS session so far, most recent first, with abstracts and any materials the speakers shared."
+listing:
+  id: past
+  contents: "talks/*/index.qmd"
+  sort: "date desc"
+  date-format: iso
+  template: assets/talks.ejs
+  template-params:
+    mode: past
+---
+
+Open a session for its abstract and any materials the speakers shared, such as slides, notebooks, prompts, code or recordings.
+
+::: {#past}
+:::

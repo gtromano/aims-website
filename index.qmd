@@ -1,0 +1,40 @@
+---
+pagetitle: "AIMS · AI in the Mathematical Sciences"
+listing:
+  id: next-session
+  contents: "talks/*/index.qmd"
+  sort: "date"
+  date-format: iso
+  template: assets/talks.ejs
+  template-params:
+    mode: next
+---
+
+::: {.aims-hero .column-page}
+![](assets/aims-banner.svg){fig-alt="AIMS: Artificial Intelligence in Mathematical Sciences reading group"}
+:::
+
+::: {.lead-in}
+**AIMS** (AI in the Mathematical Sciences) is an informal series of sessions on the use of AI in the School of Mathematical Sciences.
+:::
+
+Everyone is welcome, whatever your experience with AI.
+
+## Next session
+
+::: {#next-session}
+:::
+
+[Full schedule →](schedule.qmd) · [Past sessions and materials →](past.qmd)
+
+## When and where
+
+Sessions run on **Thursdays, 13:00–14:00**, in **Charles Carter A19**, and are also on Microsoft Teams.
+The Teams link is in the calendar invitation sent to the School.
+
+## Get involved
+
+::: {.pixel-box}
+Have you done something interesting with AI, or tried and failed? We would like to hear about it.
+See [Give a session](contribute.qmd), or get in touch with the organiser, Gaetano Romano: g (dot) romano (at) lancaster (dot) ac (dot) uk.
+:::

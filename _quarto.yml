@@ -1,0 +1,44 @@
+project:
+  type: website
+  # Only these files become pages. Anything else (e.g. notebooks or .md files
+  # a speaker drops into a materials/ folder) is copied as-is, never rendered.
+  render:
+    - "*.qmd"
+    - "talks/*/index.qmd"
+  resources:
+    - "files/**"
+    - "talks/*/materials/**"
+
+website:
+  title: "AIMS"
+  description: "AI in the Mathematical Sciences: informal sessions in the School of Mathematical Sciences, Lancaster University."
+  favicon: assets/aims-bot.svg
+  navbar:
+    title: "AIMS"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: schedule.qmd
+        text: Schedule
+      - href: past.qmd
+        text: Past sessions
+      - href: resources.qmd
+        text: Resources
+      - href: contribute.qmd
+        text: Give a session
+  page-footer:
+    left: "AIMS · AI in the Mathematical Sciences · School of Mathematical Sciences, Lancaster University"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, assets/aims.scss]
+    date-format: "dddd D MMMM YYYY"
+    include-after-body: assets/_talk-lists.html
+    link-external-newwindow: true
+
+# Labels in the title block of each session page
+language:
+  title-block-author-single: "Speaker"
+  title-block-author-plural: "Speakers"
+  title-block-published: "Date"

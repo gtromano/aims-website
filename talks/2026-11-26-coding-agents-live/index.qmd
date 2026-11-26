@@ -1,0 +1,45 @@
+---
+title: "Coding agents for mathematicians: a live session"
+author: "Maciej Buze"
+date: 2026-11-26
+time: "13:00–14:00"
+location: "Charles Carter A19"
+description: "Starting from an empty folder, a coding agent builds something in computational mathematics, steered by the audience, with reflections on what has and has not worked after almost a year of daily use."
+materials: false
+---
+
+::: {.talk-where}
+{{< meta time >}} · {{< meta location >}} · also on Microsoft Teams (link in the School calendar invite)
+:::
+
+## Abstract
+
+Many of us have a project we never started for lack of time to acquire the skills it needed: the computational counterpart of a pen-and-paper result, or a theoretical explanation of something seen in practice.
+Since January, at the suggestion of a colleague in computational materials science, I have used coding agents such as Claude Code, Codex and OpenCode in most of my research work, and I now think this is where current AI is by far the most useful to mathematicians.
+
+A research training in mathematics prepares one for a surprising range of technical work.
+What usually stands in the way is not ability but the months of dull preparation, which no active researcher can spare.
+These tools largely remove that preparation.
+Work that would have taken me weeks or months now takes minutes.
+They get a project perhaps 40% of the way alone and ordinary mathematical judgement takes it to 80%.
+The final stretch often ends up being an increasingly frustrating back-and-forth, but remains possible, and the overall speed-up is still enormous.
+The everyday friction of working with a computer has largely gone, whether that means a first script in MATLAB or Mathematica, or packaging, testing and maintaining research code on GitHub or running jobs on high-performance computing clusters.
+Almost a year in, these tools still regularly make me burst out laughing in sheer disbelief at what I am seeing.
+
+In this session, starting from an empty folder, we will build something in computational mathematics, broadly construed, steered by the audience.
+It is live because that seemed the honest way to show the tools, though a record of an earlier session is on hand in case things go astray.
+While the agent works, I will reflect on what has and has not worked and show some things I have built.
+These include [math4120.pages.dev](https://math4120.pages.dev/), a full module website with browser-based interactive notebooks, and a live student feedback tool.
+
+## Materials {#materials}
+
+Materials will be added here after the session.
+
+Related links:
+
+- [math4120.pages.dev](https://math4120.pages.dev/): module website with interactive notebooks, built with coding agents.
+- Coding agents mentioned: [Claude Code](https://www.claude.com/product/claude-code), [Codex](https://openai.com/codex/), [OpenCode](https://opencode.ai/).
+
+::: {.back-links}
+[← Schedule](../../schedule.qmd) · [Past sessions](../../past.qmd)
+:::

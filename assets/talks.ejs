@@ -1,0 +1,47 @@
+<%
+// Session list shared by the home page, Schedule and Past sessions.
+// templateParams.mode is "next" (first upcoming only), "upcoming" or "past".
+// The split is computed here at build time and again in visitors' browsers
+// (assets/_talk-lists.html), so a session moves to "Past" on its own
+// without a rebuild.
+const mode = (templateParams && templateParams.mode) || "upcoming";
+const pad = (n) => String(n).padStart(2, "0");
+const now = new Date();
+const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+const fmt = (iso, opts) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { timeZone: "UTC", ...opts });
+const names = (a) => (Array.isArray(a) ? a.map((x) => (x && x.name) || x).join(", ") : a || "");
+const empty = {
+  next: "No session is scheduled yet. Check back soon!",
+  upcoming: "No upcoming sessions are scheduled yet. Want to give one? See “Give a session”.",
+  past: "No past sessions yet.",
+}[mode];
+let shown = 0;
+%>
+```{=html}
+<div class="talk-list talk-list-<%= mode %>" data-mode="<%= mode %>">
+<% for (const item of items) {
+  const d = String(item.date || "").slice(0, 10);
+  const isPast = d < today;
+  let visible = mode === "past" ? isPast : !isPast;
+  if (mode === "next" && visible) visible = shown === 0;
+  if (visible) shown++;
+%>
+  <article class="talk-card" data-date="<%= d %>"<%- visible ? "" : " hidden" %>>
+    <a class="talk-date" href="<%- item.path %>" aria-hidden="true" tabindex="-1">
+      <span class="talk-dow"><%= fmt(d, { weekday: "short" }) %></span>
+      <span class="talk-day"><%= fmt(d, { day: "numeric" }) %></span>
+      <span class="talk-mon"><%= fmt(d, { month: "short", year: "numeric" }) %></span>
+    </a>
+    <div class="talk-body">
+      <h3 class="talk-title"><a href="<%- item.path %>"><%= item.title %></a></h3>
+      <p class="talk-speaker"><%= names(item.author) %></p>
+      <p class="talk-meta"><%= fmt(d, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) %><% if (item.time) { %> · <%= item.time %><% } %><% if (item.location) { %> · <%= item.location %><% } %></p>
+<% if (item.description) { %>      <div class="talk-desc"><%- item.description %></div>
+<% } %><% if (item.materials) { %>      <a class="talk-badge" href="<%- item.path %>#materials">Materials available</a>
+<% } %>    </div>
+  </article>
+<% } %>
+  <p class="talk-empty"<%- shown ? " hidden" : "" %>><%= empty %></p>
+</div>
+```

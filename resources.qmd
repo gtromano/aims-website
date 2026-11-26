@@ -1,0 +1,46 @@
+---
+title: "Resources"
+description: "Opportunities, tools and links collected through AIMS sessions."
+---
+
+## Free AI access for researchers
+
+Two programmes currently give academic researchers free access to frontier AI tools.
+There is also a [one-slide summary (PDF)](files/AI-access-for-researchers.pdf) with QR codes, for sharing.
+
+::: {.pixel-box}
+### Claude Team plan for scientists (Anthropic)
+
+- Standard seats are free for 12 months (normally \$20/month). Premium seats are \$15/month (normally \$100).
+- A PI signs up and adds their group, with 1 to 25 seats.
+- Includes Claude, Claude Code and Cowork, plus scientific database connectors.
+- **Who:** PIs (or equivalent) at universities and non-profit research institutes in the sciences, mathematics, computer science and engineering.
+- **How:** verify as a PI on the programme page. Review takes 5–7 working days, and availability is limited.
+
+[Programme page →](https://claude.com/programs/team-plan-for-scientists)
+:::
+
+::: {.pixel-box}
+### ChatGPT for Academic Researchers (OpenAI)
+
+- Free access to frontier models across ChatGPT, ChatGPT Work and Codex.
+- Higher usage limits, expanded deep research and larger context windows.
+- Approved researchers can invite up to 4 collaborators from their institution.
+- **Who:** researchers in the sciences, mathematics and engineering at selected research-intensive universities.
+- **How:** verify your affiliation and describe your research. New applications opened on 23 November 2026.
+
+[Programme page →](https://openai.com/index/chatgpt-for-academic-researchers/)
+:::
+
+*Summarised from the programme pages on 26 November 2026. Terms may change, so check each page before applying.*
+
+## Tools mentioned in sessions
+
+- Coding agents: [Claude Code](https://www.claude.com/product/claude-code), [Codex](https://openai.com/codex/) and [OpenCode](https://opencode.ai/).
+  See [Coding agents for mathematicians: a live session](talks/2026-11-26-coding-agents-live/index.qmd).
+- [math4120.pages.dev](https://math4120.pages.dev/): a full module website with in-browser interactive notebooks, built by Maciej Buze with coding agents.
+
+## Suggest a resource
+
+Do you know a useful paper, tool, guide or opportunity?
+Email the organiser, or add it to this page through the site's GitHub repository.

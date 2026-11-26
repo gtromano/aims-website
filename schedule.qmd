@@ -1,0 +1,20 @@
+---
+title: "Schedule"
+description: "Upcoming AIMS sessions. Thursdays, 13:00–14:00, Charles Carter A19 and on Teams."
+listing:
+  id: upcoming
+  contents: "talks/*/index.qmd"
+  sort: "date"
+  date-format: iso
+  template: assets/talks.ejs
+  template-params:
+    mode: upcoming
+---
+
+New sessions are added here as they are confirmed.
+Once a session has taken place it moves to [Past sessions](past.qmd), together with any materials the speakers share.
+
+::: {#upcoming}
+:::
+
+Would you like to give a session? See [Give a session](contribute.qmd).

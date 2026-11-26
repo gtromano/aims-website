@@ -1,0 +1,40 @@
+---
+# To add a session: copy this whole folder to talks/YYYY-MM-DD-short-name/
+# and edit the fields below. Folders starting with "_" (like this one) are
+# never published.
+title: "Session title"
+author: "Speaker Name"            # several speakers: ["A. Speaker", "B. Speaker"]
+date: 2027-01-14                  # YYYY-MM-DD. Decides Schedule vs Past sessions automatically.
+time: "13:00–14:00"
+location: "Charles Carter A19"
+description: "One or two sentences, shown in the schedule lists."
+materials: false                  # set to true once files are linked below (shows a badge)
+---
+
+::: {.talk-where}
+{{< meta time >}} · {{< meta location >}} · also on Microsoft Teams (link in the School calendar invite)
+:::
+
+## Abstract
+
+Paste the abstract here.
+
+## Materials {#materials}
+
+Materials will be added here after the session.
+
+<!--
+Put files in the materials/ folder next to this page, then list them here
+(and delete the line above), for example:
+
+- [Slides (PDF)](materials/slides.pdf)
+- [Notebook](materials/demo.ipynb)
+- [Code on GitHub](https://github.com/...)
+- [Recording](https://...)
+
+For large files such as recordings, link to them rather than adding them here.
+-->
+
+::: {.back-links}
+[← Schedule](../../schedule.qmd) · [Past sessions](../../past.qmd)
+:::

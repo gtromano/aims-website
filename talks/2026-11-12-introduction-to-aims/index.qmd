@@ -1,0 +1,28 @@
+---
+title: "Introduction to AIMS"
+author: ["C. Johnson", "M. MacDonald", "F. Pein"]
+date: 2026-11-12
+time: "13:00–14:00"
+location: "Charles Carter A19"
+description: "The first AIMS session: a panel shared their experiences, good and bad, of using AI tools in research and teaching, followed by an open discussion."
+materials: false
+---
+
+::: {.talk-where}
+{{< meta time >}} · {{< meta location >}} · also on Microsoft Teams
+:::
+
+## Abstract
+
+The first session of AIMS (AI in the Mathematical Sciences), a new informal reading group for the School.
+A panel led by C. Johnson, M. MacDonald and F. Pein shared their experiences, good and bad, of using AI tools in their research and teaching.
+An open discussion followed.
+Everyone is welcome, whatever your experience with AI.
+
+## Materials {#materials}
+
+Materials from the panel will be added here if the speakers share them.
+
+::: {.back-links}
+[← Schedule](../../schedule.qmd) · [Past sessions](../../past.qmd)
+:::
