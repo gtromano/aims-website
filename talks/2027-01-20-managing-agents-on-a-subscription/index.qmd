@@ -1,0 +1,25 @@
+---
+title: "Managing Agents on a Subscription"
+author: "Florian Pein"
+date: 2027-01-20
+time: "16:00–17:00"
+location: "Charles Carter A18"
+description: "Managing AI agents within a subscription plan."
+materials: false
+---
+
+::: {.talk-where}
+{{< meta time >}} · {{< meta location >}}
+:::
+
+## Abstract
+
+This session looks at how to manage AI agents when working within the limits of a subscription plan.
+
+## Materials {#materials}
+
+Materials will be added here after the session.
+
+::: {.back-links}
+[← Schedule](../../schedule.qmd) · [Past sessions](../../past.qmd)
+:::

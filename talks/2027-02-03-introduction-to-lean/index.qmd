@@ -1,0 +1,25 @@
+---
+title: "Introduction to Lean"
+author: "Jan Grabowski"
+date: 2027-02-03
+time: "16:00–17:00"
+location: "Charles Carter A18"
+description: "An introduction to Lean"
+materials: false
+---
+
+::: {.talk-where}
+{{< meta time >}} · {{< meta location >}}
+:::
+
+## Abstract
+
+This session introduces Lean and how it can be used to write mathematical statements and check their proofs.
+
+## Materials {#materials}
+
+Materials will be added here after the session.
+
+::: {.back-links}
+[← Schedule](../../schedule.qmd) · [Past sessions](../../past.qmd)
+:::

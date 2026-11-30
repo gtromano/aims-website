@@ -1,6 +1,6 @@
 ---
 title: "Schedule"
-description: "Upcoming AIMS sessions. Thursdays, 13:00–14:00, Charles Carter A19 and on Teams."
+description: "Upcoming AIMS sessions, with dates, times and locations."
 listing:
   id: upcoming
   contents: "talks/*/index.qmd"
